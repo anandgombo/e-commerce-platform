@@ -1,0 +1,11 @@
+<section class="panel">
+  <div class="panel-head"><h2>Recent orders</h2><a class="btn btn-ghost" href="{% url 'orders-list' %}">All orders</a></div>
+  {% if recent_orders %}
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">Order</th><th scope="col">Customer</th><th scope="col">Product</th><th scope="col">Qty</th><th scope="col">Total</th><th scope="col">Status</th></tr></thead>
+      <tbody>{% for o in recent_orders %}<tr><td>{{ o }}</td><td>{{ o.customer_name }}</td><td>{{ o.product.name }}</td><td>{{ o.quantity }}</td><td>{{ o.total_display }}</td><td>{{ o.get_status_display }}</td></tr>{% endfor %}</tbody>
+    </table>
+  </div>
+  {% else %}<p class="empty">No orders yet.</p>{% endif %}
+</section>
