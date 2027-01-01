@@ -2,7 +2,7 @@
 
 A compact storefront back office: catalogue, categories and order management.
 
-**Live demo:** https://e-commerce-platform.onrender.com
+**Live demo:** https://e-commerce-platform-42lx.onrender.com
 **Repository:** https://github.com/anandgombo/e-commerce-platform
 
 ## Demo login
@@ -57,7 +57,7 @@ collects static files, migrates and seeds the demo data. The start command runs 
 `$PORT`. Health check: `/healthz/`.
 
 Environment variables (set at service creation): `DEBUG=False`, `SECRET_KEY` (random),
-`ALLOWED_HOSTS` (e-commerce-platform.onrender.com), `PYTHON_VERSION=3.12.10`.
+`ALLOWED_HOSTS` (.onrender.com), `PYTHON_VERSION=3.12.10`.
 
 ## Project structure
 
